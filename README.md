@@ -36,6 +36,8 @@ Happiness level analysis.
 Annual average working hours comparison.
 
 Interactive Power BI dashboard for exploring city-level insights.
+
+
 📈 Project Impact
 - Enabled interactive comparison of multiple cities using key quality-of-life indicators.
 - Helped identify differences in pollution levels, sunshine hours, happiness, and working patterns.
